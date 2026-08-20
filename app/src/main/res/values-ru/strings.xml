@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- constant values -->
+    <string name="shared_preferences_name">main</string>
+    <string name="notification_channel_name">Mood Channel</string>
+    <string name="notification_channel_description">The standard channel for MoodTracker app.</string>
+    <!-- title -->
+    <string name="app_name">MoodTracker</string>
+    <string name="app_slogan">Ваш надёжный трекер настроения.</string>
+    <!-- SignUp and Login activities -->
+    <string name="sign_up_title">Регистрация</string>
+    <string name="login_title">Вход</string>
+    <string name="sign_up_username_label">Ваше имя:</string>
+    <string name="sign_up_or_login_email_label">Ваш email-адрес:</string>
+    <string name="sign_up_password_label">Придумайте пароль:</string>
+    <string name="login_password_label">Ваш пароль:</string>
+    <string name="sign_up_repeat_password_label">Повторите пароль:</string>
+    <string name="sign_up_submit_button_text">Зарегистрироваться</string>
+    <string name="login_submit_button_text">Войти</string>
+    <string name="sign_up_go_to_login_link">У меня есть аккаунт</string>
+    <string name="login_go_to_sign_up_link">У меня нет аккаунта</string>
+    <!-- Main activity -->
+    <string name="main_history_button_text">История</string>
+    <string name="main_profile_button_text">Профиль</string>
+    <!-- History activity -->
+    <string name="history_title">История настроения</string>
+    <string name="history_no_entries">У вас ещё нет записей настроения.</string>
+    <!-- CreateEntry and EditEntry activities -->
+    <string name="create_entry_title">Новая запись</string>
+    <string name="edit_entry_title">Редактировать запись</string>
+    <string name="create_or_edit_entry_mood_label">Настроение:</string>
+    <string name="create_or_edit_entry_note_label">Заметка (необязательно):</string>
+    <string name="create_or_edit_entry_done_button_text">Готово</string>
+    <string name="create_or_edit_entry_cancel_button_text">Отмена</string>
+    <!-- Profile activity -->
+    <string name="profile_title">Профиль</string>
+    <string name="profile_email_label">Ваш email-адрес:</string>
+    <string name="profile_username_label">Ваше имя:</string>
+    <string name="profile_password_label">Ваш пароль:</string>
+    <string name="profile_save_button_text">Сохранить</string>
+    <string name="profile_logout_button_text">Выйти</string>
+    <string name="profile_delete_account_button_text">Удалить аккаунт</string>
+    <!-- EntryCard component -->
+    <string name="entry_card_no_note">Нет заметки</string>
+    <!-- EntryCardBlock component -->
+    <string name="entry_card_block_no_entries">За этот день записей настроения нет.</string>
+    <!-- toast notifications -->
+    <string name="toast_some_of_required_fields_are_empty">Заполните все обязательные поля</string>
+    <string name="toast_mood_not_checked">Отметьте ваше настроение</string>
+    <string name="toast_passwords_do_not_match">Пароли не совпадают</string>
+    <string name="toast_no_connection">Нет соединения с сервером</string>
+    <string name="toast_invalid_email_or_password">Неверно введён email-адрес или пароль</string>
+    <string name="toast_error_at_sign_up">Не удалось зарегистрировать пользователя</string>
+    <string name="toast_error_after_sign_up">Регистрация прошла успешно, но при входе произошла техническая ошибка</string>
+    <string name="toast_entry_saved">Запись сохранена</string>
+    <string name="toast_entry_not_saved">Не удалось сохранить запись</string>
+    <string name="toast_entry_deleted">Запись удалена</string>
+    <string name="toast_entry_not_deleted">Не удалось удалить запись</string>
+    <string name="toast_could_not_load_entry_data_on_edit">Не удалось загрузить данные о записи</string>
+    <string name="toast_profile_updated">Данные профиля обновлены</string>
+    <string name="toast_profile_not_updated">Произошла техническая ошибка при обновлении данных профиля</string>
+    <string name="toast_account_not_deleted">Произошла техническая ошибка при удалении аккаунта</string>
+    <!-- dialog fragments -->
+    <string name="dialog_answer_yes">Да</string>
+    <string name="dialog_answer_no">Нет</string>
+    <string name="dialog_cancel_creating_entry_title">Отмена</string>
+    <string name="dialog_cancel_creating_entry_text">Вы точно хотите отменить создание записи?</string>
+    <string name="dialog_cancel_editing_entry_title">Отмена</string>
+    <string name="dialog_cancel_editing_entry_text">Вы точно хотите отменить редактирование записи?</string>
+    <string name="dialog_delete_entry_title">Удаление</string>
+    <string name="dialog_delete_entry_text">Вы точно хотите удалить эту запись?</string>
+    <string name="dialog_logout_title">Выход</string>
+    <string name="dialog_logout_text">Вы точно хотите выйти?</string>
+    <string name="dialog_delete_account_title">Удаление аккаунта</string>
+    <string name="dialog_delete_account_text">Восстановить аккаунт после удаления будет невозможно. Вы уверены?</string>
+    <!-- push notifications -->
+    <string name="push_reminder_title">Как вы себя чувствуете?</string>
+    <string name="push_reminder_text">Пора отметить ваше настроение ✨</string>
+    <!-- mood recommendations -->
+    <string name="recommendation_no_mood_entries">Пора записать сегодняшнее настроение.</string>
+    <string name="recommendation_crying">Сегодня вам тяжело. Постарайтесь относиться к себе особенно бережно. Иногда достаточно просто переждать и подышать.</string>
+    <string name="recommendation_sad">Немного грустно, но это нормально. Может помочь тёплый чай, музыка или короткая прогулка.</string>
+    <string name="recommendation_neutral">Спокойный день без сильных эмоций — это тоже хороший день. Можно просто побыть в этом состоянии.</string>
+    <string name="recommendation_elated">Кажется, сегодня есть энергия. Возможно, сейчас хороший момент сделать что-то приятное для себя.</string>
+    <string name="recommendation_happy">Здорово, что вам сегодня радостно. Такие моменты стоит замечать и запоминать.</string>
+    <string name="recommendation_got_worse">Похоже, настроение сегодня стало тяжелее. Если есть возможность — стоит замедлиться и дать себе передышку.</string>
+    <string name="recommendation_got_better">Настроение стало лучше — это хороший знак. Иногда даже маленькие сдвиги вверх имеют значение.</string>
+    <string name="recommendation_full_day_crying">Сегодня было тяжело весь день. Очень важно не оставаться с этим в одиночку, даже мысленно.</string>
+    <string name="recommendation_full_day_sad">Грусть держалась весь день. Возможно, организму просто нужно больше покоя.</string>
+    <string name="recommendation_full_day_neutral">Ровный, спокойный день без резких перепадов. Такое состояние тоже ресурсное.</string>
+    <string name="recommendation_full_day_elated">Хорошее устойчивое настроение — редкая и ценная штука. Классно, что вы это заметили.</string>
+    <string name="recommendation_full_day_happy">Целый день на радостной волне — пусть это станет тёплым воспоминанием.</string>
+</resources>

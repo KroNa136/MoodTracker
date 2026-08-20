@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- constant values -->
+    <string name="shared_preferences_name">main</string>
+    <string name="notification_channel_name">Mood Channel</string>
+    <string name="notification_channel_description">The standard notification channel for the MoodTracker app.</string>
+    <!-- title -->
+    <string name="app_name">MoodTracker</string>
+    <string name="app_slogan">Your reliable mood tracker.</string>
+    <!-- SignUp and Login activities -->
+    <string name="sign_up_title">Sign Up</string>
+    <string name="login_title">Log In</string>
+    <string name="sign_up_username_label">Your name:</string>
+    <string name="sign_up_or_login_email_label">Your email address:</string>
+    <string name="sign_up_password_label">Create a password:</string>
+    <string name="login_password_label">Your password:</string>
+    <string name="sign_up_repeat_password_label">Repeat password:</string>
+    <string name="sign_up_submit_button_text">Sign Up</string>
+    <string name="login_submit_button_text">Log In</string>
+    <string name="sign_up_go_to_login_link">I already have an account</string>
+    <string name="login_go_to_sign_up_link">I don’t have an account</string>
+    <!-- Main activity -->
+    <string name="main_history_button_text">History</string>
+    <string name="main_profile_button_text">Profile</string>
+    <!-- History activity -->
+    <string name="history_title">Mood History</string>
+    <string name="history_no_entries">You don\'t have any mood entries yet.</string>
+    <!-- CreateEntry and EditEntry activities -->
+    <string name="create_entry_title">New Entry</string>
+    <string name="edit_entry_title">Edit Entry</string>
+    <string name="create_or_edit_entry_mood_label">Mood:</string>
+    <string name="create_or_edit_entry_note_label">Note (optional):</string>
+    <string name="create_or_edit_entry_done_button_text">Done</string>
+    <string name="create_or_edit_entry_cancel_button_text">Cancel</string>
+    <!-- Profile activity -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_email_label">Your email address:</string>
+    <string name="profile_username_label">Your name:</string>
+    <string name="profile_password_label">Your password:</string>
+    <string name="profile_save_button_text">Save</string>
+    <string name="profile_logout_button_text">Log Out</string>
+    <string name="profile_delete_account_button_text">Delete Account</string>
+    <!-- EntryCard component -->
+    <string name="entry_card_no_note">No note</string>
+    <!-- EntryCardBlock component -->
+    <string name="entry_card_block_no_entries">There are no mood entries for this day.</string>
+    <!-- toast notifications -->
+    <string name="toast_some_of_required_fields_are_empty">Please fill in all required fields</string>
+    <string name="toast_mood_not_checked">Please select your mood</string>
+    <string name="toast_passwords_do_not_match">Passwords do not match</string>
+    <string name="toast_no_connection">No connection to the server</string>
+    <string name="toast_invalid_email_or_password">Invalid email address or password</string>
+    <string name="toast_error_at_sign_up">Failed to register the user</string>
+    <string name="toast_error_after_sign_up">Registration was successful, but a technical error occurred during login</string>
+    <string name="toast_entry_saved">Entry saved</string>
+    <string name="toast_entry_not_saved">Failed to save the entry</string>
+    <string name="toast_entry_deleted">Entry deleted</string>
+    <string name="toast_entry_not_deleted">Failed to delete the entry</string>
+    <string name="toast_could_not_load_entry_data_on_edit">Failed to load entry data</string>
+    <string name="toast_profile_updated">Profile data updated</string>
+    <string name="toast_profile_not_updated">A technical error occurred while updating profile data</string>
+    <string name="toast_account_not_deleted">A technical error occurred while deleting the account</string>
+    <!-- dialog fragments -->
+    <string name="dialog_answer_yes">Yes</string>
+    <string name="dialog_answer_no">No</string>
+    <string name="dialog_cancel_creating_entry_title">Cancel</string>
+    <string name="dialog_cancel_creating_entry_text">Are you sure you want to cancel creating the entry?</string>
+    <string name="dialog_cancel_editing_entry_title">Cancel</string>
+    <string name="dialog_cancel_editing_entry_text">Are you sure you want to cancel editing the entry?</string>
+    <string name="dialog_delete_entry_title">Delete</string>
+    <string name="dialog_delete_entry_text">Are you sure you want to delete this entry?</string>
+    <string name="dialog_logout_title">Log Out</string>
+    <string name="dialog_logout_text">Are you sure you want to log out?</string>
+    <string name="dialog_delete_account_title">Delete Account</string>
+    <string name="dialog_delete_account_text">You won’t be able to restore your account after deletion. Are you sure?</string>
+    <!-- push notifications -->
+    <string name="push_reminder_title">How are you feeling?</string>
+    <string name="push_reminder_text">It’s time to log your mood ✨</string>
+    <!-- mood recommendations -->
+    <string name="recommendation_no_mood_entries">It’s time to log today’s mood.</string>
+    <string name="recommendation_crying">Today feels really heavy. Try to be especially gentle with yourself. Sometimes it’s enough to pause and take a few breaths.</string>
+    <string name="recommendation_sad">Feeling a bit sad is okay. A warm drink, music, or a short walk might help.</string>
+    <string name="recommendation_neutral">A calm day without strong emotions is still a good day. It’s okay to simply stay in this state.</string>
+    <string name="recommendation_elated">It seems you have some energy today. This might be a good moment to do something nice for yourself.</string>
+    <string name="recommendation_happy">It’s great that you’re feeling happy today. Moments like this are worth noticing and remembering.</string>
+    <string name="recommendation_got_worse">It looks like your mood became heavier today. If possible, try to slow down and give yourself a break.</string>
+    <string name="recommendation_got_better">Your mood improved — that’s a good sign. Even small positive shifts matter.</string>
+    <string name="recommendation_full_day_crying">Today was hard from start to finish. It’s really important not to stay alone with this, even mentally.</string>
+    <string name="recommendation_full_day_sad">Sadness stayed with you all day. Your body might simply need more rest.</string>
+    <string name="recommendation_full_day_neutral">A steady, calm day without sharp changes. This state can be quietly supportive.</string>
+    <string name="recommendation_full_day_elated">A consistently good mood is rare and valuable. It’s great that you noticed it.</string>
+    <string name="recommendation_full_day_happy">A whole day on a happy note — let it become a warm memory.</string>
+</resources>
